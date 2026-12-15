@@ -1,0 +1,820 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇9i果冻工厂_创意果冻生产基地_果冻定制与潮流零食品牌</title>
+<meta name="description" content="蘑菇9i果冻工厂专注创意果冻研发与生产，提供果冻定制、潮流零食礼盒与品牌联名服务，打造年轻化的果冻文化体验空间。">
+<meta name="keywords" content="蘑菇9i果冻工厂,果冻定制,创意果冻,果冻礼盒,潮流零食">
+<link rel="canonical" href="https://www.mushroom9i.example.com/">
+<meta property="og:title" content="蘑菇9i果冻工厂_创意果冻生产基地_果冻定制与潮流零食品牌">
+<meta property="og:description" content="蘑菇9i果冻工厂专注创意果冻研发与生产，提供果冻定制、潮流零食礼盒与品牌联名服务。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#6a3df0;
+  --primary-deep:#4a23c4;
+  --accent:#ff5d8f;
+  --mint:#22c9a6;
+  --ink:#1d1b2e;
+  --ink-soft:#4b4866;
+  --line:#e6e3f5;
+  --bg:#f6f4ff;
+  --bg-alt:#ffffff;
+  --radius:18px;
+  --shadow:0 12px 34px rgba(74,35,196,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+section{padding:4.5rem 0}
+h1,h2,h3{line-height:1.35;letter-spacing:.5px}
+h1{font-size:clamp(1.9rem,4.4vw,3.1rem)}
+h2{font-size:clamp(1.5rem,3vw,2.2rem);margin-bottom:.6rem}
+h3{font-size:clamp(1.1rem,2vw,1.35rem)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:3px;
+  color:var(--primary);font-weight:700;margin-bottom:.7rem;
+}
+.lead{color:var(--ink-soft);max-width:760px}
+.btn{
+  display:inline-block;padding:.78rem 1.7rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:2px solid transparent;
+  cursor:pointer;transition:.28s;font-family:inherit;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 22px rgba(106,61,240,.32)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--primary-deep);transform:translateY(-2px)}
+.btn-ghost{border-color:var(--primary);color:var(--primary);background:transparent}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--primary);color:#fff}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* ---------- Header ---------- */
+header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;color:var(--primary-deep)}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:none;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(106,61,240,.35);
+}
+nav ul{display:flex;gap:1.6rem;align-items:center}
+nav a{font-size:.93rem;font-weight:600;color:var(--ink-soft);transition:.24s;position:relative;padding:.2rem 0}
+nav a::after{
+  content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;
+  background:var(--primary);transition:.28s;border-radius:2px;
+}
+nav a:hover,nav a:focus-visible{color:var(--primary)}
+nav a:hover::after,nav a:focus-visible::after{width:100%}
+.nav-toggle{
+  display:none;background:none;border:2px solid var(--line);border-radius:10px;
+  width:44px;height:40px;cursor:pointer;padding:.4rem;flex-direction:column;
+  justify-content:space-around;align-items:center;
+}
+.nav-toggle span{display:block;width:22px;height:2.5px;background:var(--primary-deep);border-radius:2px;transition:.3s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(255,93,143,.16),transparent 46%),
+    radial-gradient(circle at 88% 8%,rgba(34,201,166,.16),transparent 44%),
+    linear-gradient(160deg,#ffffff 0%,#f1ecff 100%);
+  padding:5rem 0 4.5rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.hero h1 span{
+  background:linear-gradient(100deg,var(--primary),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{margin:1.3rem 0 2rem;font-size:1.05rem}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap}
+.hero-stats{display:flex;gap:2.4rem;margin-top:2.6rem;flex-wrap:wrap}
+.hero-stats strong{display:block;font-size:1.7rem;color:var(--primary-deep)}
+.hero-stats small{color:var(--ink-soft);font-size:.85rem}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:26px;box-shadow:var(--shadow);width:100%;object-fit:cover;
+  aspect-ratio:4/3.4;
+}
+.float-card{
+  position:absolute;bottom:-18px;left:-14px;background:#fff;border-radius:16px;
+  padding:.9rem 1.2rem;box-shadow:var(--shadow);font-size:.85rem;font-weight:700;
+  color:var(--primary-deep);display:flex;align-items:center;gap:.6rem;
+  animation:bob 4s ease-in-out infinite;
+}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--mint);flex:none}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){
+  .float-card{animation:none}
+  *{transition-duration:.01ms!important}
+}
+
+/* ---------- Section titles ---------- */
+.sec-head{text-align:center;margin-bottom:2.8rem}
+.sec-head .lead{margin:0 auto}
+
+/* ---------- Cards ---------- */
+.grid{display:grid;gap:1.6rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--bg-alt);border-radius:var(--radius);padding:1.8rem;
+  border:1px solid var(--line);transition:.3s;position:relative;overflow:hidden;
+}
+.card::before{
+  content:"";position:absolute;inset:0 auto auto 0;width:100%;height:4px;
+  background:linear-gradient(90deg,var(--primary),var(--accent));
+  transform:scaleX(0);transform-origin:left;transition:.35s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent}
+.card:hover::before,.card:focus-within::before{transform:scaleX(1)}
+.card h3{margin:.6rem 0 .7rem;color:var(--primary-deep)}
+.card p{color:var(--ink-soft);font-size:.94rem}
+.icon-pill{
+  width:48px;height:48px;border-radius:14px;display:grid;place-items:center;
+  font-size:1.3rem;background:rgba(106,61,240,.1);color:var(--primary);
+}
+
+/* ---------- Feature strip ---------- */
+.strip{background:linear-gradient(135deg,var(--primary-deep),var(--primary) 55%,#8f5bff);color:#fff}
+.strip .container{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center}
+.strip strong{display:block;font-size:1.9rem;letter-spacing:1px}
+.strip span{font-size:.85rem;opacity:.86}
+
+/* ---------- Products / filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin-bottom:2.2rem}
+.chip{
+  padding:.5rem 1.25rem;border-radius:999px;border:1.5px solid var(--line);
+  background:#fff;font-size:.88rem;font-weight:600;color:var(--ink-soft);
+  cursor:pointer;transition:.25s;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 6px 16px rgba(106,61,240,.3)}
+.product{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  transition:.32s;display:flex;flex-direction:column;
+}
+.product:hover,.product:focus-within{transform:translateY(-7px);box-shadow:var(--shadow)}
+.product img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:.5s}
+.product:hover img{transform:scale(1.05)}
+.product-body{padding:1.25rem 1.4rem 1.5rem;flex:1;display:flex;flex-direction:column}
+.tag{
+  display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:1px;
+  color:var(--mint);background:rgba(34,201,166,.12);padding:.18rem .6rem;
+  border-radius:999px;margin-bottom:.55rem;align-self:flex-start;
+}
+.product h3{font-size:1.05rem;margin-bottom:.5rem}
+.product p{font-size:.88rem;color:var(--ink-soft);flex:1}
+.product-meta{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;font-size:.85rem;color:var(--ink-soft)}
+.product.hidden{display:none}
+
+/* ---------- Story / split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.split img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.split ul li{
+  position:relative;padding-left:1.7rem;margin-bottom:.85rem;color:var(--ink-soft);font-size:.96rem;
+}
+.split ul li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--mint);font-weight:900;
+}
+
+/* ---------- Timeline ---------- */
+.timeline{position:relative;padding-left:2rem;border-left:2px dashed rgba(106,61,240,.3)}
+.tl-item{position:relative;padding:0 0 1.9rem 1.2rem}
+.tl-item::before{
+  content:"";position:absolute;left:-2.55rem;top:.45rem;width:14px;height:14px;
+  border-radius:50%;background:var(--primary);border:3px solid #fff;box-shadow:0 0 0 3px rgba(106,61,240,.18);
+}
+.tl-item h3{font-size:1.05rem;color:var(--primary-deep)}
+.tl-item time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.tl-item p{font-size:.92rem;color:var(--ink-soft);margin-top:.35rem}
+
+/* ---------- News ---------- */
+.news-item{
+  display:grid;grid-template-columns:96px 1fr;gap:1.2rem;padding:1.5rem;
+  background:#fff;border-radius:16px;border:1px solid var(--line);transition:.3s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:transparent}
+.news-date{
+  background:linear-gradient(150deg,var(--primary),#9a6bff);color:#fff;border-radius:14px;
+  display:grid;place-items:center;text-align:center;padding:.8rem .3rem;
+}
+.news-date strong{font-size:1.5rem;line-height:1}
+.news-date span{font-size:.72rem;opacity:.9}
+.news-item h3{font-size:1.02rem;margin-bottom:.35rem}
+.news-item p{font-size:.88rem;color:var(--ink-soft)}
+
+/* ---------- FAQ ---------- */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.9rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.15rem 1.4rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--primary)}
+.faq-q .plus{font-size:1.3rem;color:var(--primary);transition:.3s;flex:none;line-height:1}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.4rem 1.25rem;color:var(--ink-soft);font-size:.93rem}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:
+    radial-gradient(circle at 80% 20%,rgba(255,255,255,.18),transparent 50%),
+    linear-gradient(135deg,var(--primary-deep),var(--primary));
+  color:#fff;border-radius:26px;padding:3rem 2rem;text-align:center;
+}
+.cta h2{color:#fff}
+.cta p{opacity:.9;max-width:620px;margin:.8rem auto 1.8rem}
+.cta .btn-primary{background:#fff;color:var(--primary-deep);box-shadow:none}
+.cta .btn-primary:hover{background:#f1ecff}
+.cta .btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.cta .btn-ghost:hover{background:#fff;color:var(--primary-deep);border-color:#fff}
+
+/* ---------- Footer ---------- */
+footer{background:#1a1730;color:#c9c4e4;padding:3.4rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem;margin-bottom:2.4rem}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:1rem;letter-spacing:1px}
+footer li{margin-bottom:.55rem}
+footer a{color:#a9a3cc;transition:.24s}
+footer a:hover{color:var(--accent)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);padding-top:1.4rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8a84b3;
+}
+
+/* ---------- Toast & Back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,140%);
+  background:var(--primary-deep);color:#fff;padding:.85rem 1.6rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:0 14px 34px rgba(74,35,196,.4);
+  z-index:200;transition:transform .4s cubic-bezier(.2,.9,.3,1.3);white-space:nowrap;
+}
+.toast.show{transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--primary);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(106,61,240,.4);opacity:0;pointer-events:none;
+  transition:.3s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--primary-deep);transform:translateY(-3px)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .strip .container{grid-template-columns:repeat(2,1fr);gap:1.8rem}
+}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .split{grid-template-columns:1fr}
+  .split img{aspect-ratio:16/10}
+}
+@media (max-width:768px){
+  section{padding:3.2rem 0}
+  nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(29,27,46,.08);
+    max-height:0;overflow:hidden;transition:max-height .38s ease;
+  }
+  nav.open{max-height:420px}
+  nav ul{flex-direction:column;gap:0;padding:.6rem 5%}
+  nav li{width:100%;border-bottom:1px solid var(--line)}
+  nav li:last-child{border-bottom:0}
+  nav a{display:block;padding:.9rem 0;font-size:1rem}
+  .nav-toggle{display:flex}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{gap:1.6rem}
+  .news-item{grid-template-columns:1fr}
+  .news-date{grid-auto-flow:column;justify-content:start;gap:.6rem;padding:.6rem 1rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .btn{padding:.7rem 1.3rem;font-size:.9rem}
+  .hero{padding:3rem 0}
+  .cta{padding:2.2rem 1.2rem;border-radius:20px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="蘑菇9i果冻工厂首页">
+      <span class="logo-mark" aria-hidden="true">9i</span>
+      蘑菇9i果冻工厂
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">工厂介绍</a></li>
+        <li><a href="#products">果冻产品</a></li>
+        <li><a href="#craft">制作工艺</a></li>
+        <li><a href="#story">品牌历程</a></li>
+        <li><a href="#news">工厂动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">MUSHROOM 9i JELLY FACTORY</span>
+        <h1 id="heroTitle">让每一颗果冻，<br>都成为<span>舌尖上的小惊喜</span></h1>
+        <p class="lead">
+          蘑菇9i果冻工厂是一座以创意果冻研发为核心的现代化生产基地。我们把果汁、果肉与天然胶体结合，
+          用标准化产线与柔性定制能力，为品牌客户、餐饮渠道与年轻消费者提供好吃、好看、好玩的果冻产品。
+        </p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">浏览果冻产品</a>
+          <a href="#contact" class="btn btn-ghost">预约工厂参观</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>36</strong><small>款在售果冻</small></div>
+          <div><strong>12</strong><small>条柔性产线</small></div>
+          <div><strong>98%</strong><small>客户复购率</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?auto=format&fit=crop&w=900&q=80"
+             alt="蘑菇9i果冻工厂生产的彩色创意果冻产品陈列" loading="eager" width="900" height="760">
+        <div class="float-card"><span class="dot"></span>本月新品：蜜桃气泡果冻已上线</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Strip -->
+  <div class="strip" aria-label="工厂关键数据">
+    <div class="container">
+      <div><strong>18年</strong><span>果冻研发制造经验</span></div>
+      <div><strong>20万级</strong><span>洁净灌装车间</span></div>
+      <div><strong>72小时</strong><span>打样交付周期</span></div>
+      <div><strong>500+</strong><span>合作品牌与渠道</span></div>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">ABOUT THE FACTORY</span>
+        <h2 id="aboutTitle">一座专注于果冻的创意工厂</h2>
+        <p class="lead">
+          蘑菇9i果冻工厂从果冻这一件事做起，把研发、生产、包装与品牌服务串成一条完整的链路，
+          让果冻不再只是货架上的小零食，而是一种可以被分享、被收藏、被记住的甜蜜体验。
+        </p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-pill" aria-hidden="true">🍮</div>
+          <h3>果冻研发中心</h3>
+          <p>设有独立的果冻配方实验室，围绕胶体复配、风味释放与口感层次进行长期测试，每年推出超过四十款风味样品，供合作品牌挑选与二次开发。</p>
+        </article>
+        <article class="card">
+          <div class="icon-pill" aria-hidden="true">🏭</div>
+          <h3>柔性生产基地</h3>
+          <p>十二条柔性产线可切换杯装、袋装、条状与异形模具果冻，支持小批量试产到规模化量产，让创意果冻从概念到成品只需一次对接。</p>
+        </article>
+        <article class="card">
+          <div class="icon-pill" aria-hidden="true">🎨</div>
+          <h3>联名与定制服务</h3>
+          <p>为品牌联名、节庆礼盒、餐饮甜品店提供果冻定制方案，从造型设计到包装打样全程跟进，让每一款果冻都带有清晰的品牌个性。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" aria-labelledby="productsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">JELLY COLLECTION</span>
+        <h2 id="productsTitle">果冻产品系列</h2>
+        <p class="lead">按口感与使用场景分类，点击标签即可筛选。所有产品均由蘑菇9i果冻工厂自有产线完成灌装与质检。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="果冻产品筛选">
+        <button class="chip active" data-filter="all">全部果冻</button>
+        <button class="chip" data-filter="fruit">果汁果冻</button>
+        <button class="chip" data-filter="soda">气泡果冻</button>
+        <button class="chip" data-filter="gift">礼盒果冻</button>
+        <button class="chip" data-filter="biz">定制果冻</button>
+      </div>
+
+      <div class="grid grid-3" id="productGrid">
+        <article class="product" data-cat="fruit">
+          <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=700&q=80"
+               alt="蘑菇9i果冻工厂蜜桃果汁果冻杯装产品" loading="lazy" width="700" height="480">
+          <div class="product-body">
+            <span class="tag">果汁果冻</span>
+            <h3>蜜桃高果汁果冻</h3>
+            <p>果汁添加量充足，入口是完整的水蜜桃香气，胶体柔软带弹，适合作为日常小零食与儿童分享装。</p>
+            <div class="product-meta"><span>杯装 · 90g</span><span>热销款</span></div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="soda">
+          <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=700&q=80"
+               alt="蘑菇9i果冻工厂青提气泡果冻条状产品" loading="lazy" width="700" height="480">
+          <div class="product-body">
+            <span class="tag">气泡果冻</span>
+            <h3>青提气泡爆汁果冻</h3>
+            <p>在果冻中锁入细腻气泡，咀嚼时释放清爽青提风味，冷藏后口感更佳，是夏季渠道的常青款。</p>
+            <div class="product-meta"><span>条状 · 60g</span><span>季节推荐</span></div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="gift">
+          <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=80"
+               alt="蘑菇9i果冻工厂节庆果冻礼盒组合装" loading="lazy" width="700" height="480">
+          <div class="product-body">
+            <span class="tag">礼盒果冻</span>
+            <h3>四季风味果冻礼盒</h3>
+            <p>四款季节风味组合成盒，外观采用低饱和配色，适合作为伴手礼、节日问候与品牌活动赠品。</p>
+            <div class="product-meta"><span>礼盒 · 12杯</span><span>节庆款</span></div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="fruit">
+          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=80"
+               alt="蘑菇9i果冻工厂芒果椰果果冻杯" loading="lazy" width="700" height="480">
+          <div class="product-body">
+            <span class="tag">果汁果冻</span>
+            <h3>芒果椰果双拼果冻</h3>
+            <p>芒果果冻与椰果粒分层灌注，一勺能吃到两种质地，常被甜品店选作饮品加料与杯装甜品基底。</p>
+            <div class="product-meta"><span>大杯 · 200g</span><span>餐饮款</span></div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="soda">
+          <img src="https://images.unsplash.com/photo-1546171753-97d7676e4602?auto=format&fit=crop&w=700&q=80"
+               alt="蘑菇9i果冻工厂柠檬气泡果冻杯产品图" loading="lazy" width="700" height="480">
+          <div class="product-body">
+            <span class="tag">气泡果冻</span>
+            <h3>青柠檬盐气泡果冻</h3>
+            <p>青柠檬的酸与一点海盐收尾，气泡感轻盈，适合健身后补水解馋，也让果冻的口味边界更开阔。</p>
+            <div class="product-meta"><span>杯装 · 110g</span><span>新品</span></div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="biz">
+          <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=700&q=80"
+               alt="蘑菇9i果冻工厂为客户定制的异形果冻模具样品" loading="lazy" width="700" height="480">
+          <div class="product-body">
+            <span class="tag">定制果冻</span>
+            <h3>品牌联名异形果冻</h3>
+            <p>可按品牌吉祥物、门店标志或活动主题开模，支持多种风味与颜色组合，是蘑菇9i果冻工厂最受欢迎的定制服务。</p>
+            <div class="product-meta"><span>定制 · 起订量灵活</span><span>联名款</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section id="craft" aria-labelledby="craftTitle" style="background:#fff;">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">HOW IT IS MADE</span>
+        <h2 id="craftTitle">果冻工厂的制作工艺</h2>
+        <p class="lead" style="margin:1rem 0 1.6rem;">
+          果冻的好吃并不偶然。从原料筛选到灌装封口，蘑菇9i果冻工厂把每一步都拆解成可被记录与复现的标准动作。
+        </p>
+        <ul>
+          <li>原料端只选当季浓缩果汁与可溯源胶体，入厂前完成风味与理化双重检测。</li>
+          <li>配方实验室先做小样，通过口感盲测后再进入中试，避免大批量试错成本。</li>
+          <li>20万级洁净车间完成调配、灭菌与灌装，全程记录温度与时间曲线。</li>
+          <li>成品经过静置观察与抽检，确认弹性、析水与色泽稳定后才装箱出库。</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=80"
+           alt="蘑菇9i果冻工厂洁净车间内的果冻灌装生产流程" loading="lazy" width="900" height="720">
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">BRAND JOURNEY</span>
+        <h2 id="storyTitle">蘑菇9i果冻工厂的成长脉络</h2>
+        <p class="lead">从一个只做杯装果冻的小工坊，到如今具备柔性定制能力的果冻工厂，我们把每一步都留在了时间线里。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>2011</time>
+          <h3>工坊起步，只做一款果冻</h3>
+          <p>创始团队在当地市场租下小厂房，专注做一款高果汁含量的杯装果冻，靠口碑积累起第一批稳定的餐饮客户。</p>
+        </div>
+        <div class="tl-item">
+          <time>2015</time>
+          <h3>建立果冻配方实验室</h3>
+          <p>引入专业研发人员，开始系统研究胶体复配与风味释放，果冻品类从单一杯装扩展到条状与袋装。</p>
+        </div>
+        <div class="tl-item">
+          <time>2019</time>
+          <h3>迁入现代化生产基地</h3>
+          <p>新厂区投入使用，洁净车间与自动化灌装线让产能与稳定性同步提升，果冻开始进入更多零售渠道。</p>
+        </div>
+        <div class="tl-item">
+          <time>2023</time>
+          <h3>推出联名定制业务</h3>
+          <p>果冻定制的需求快速增长，蘑菇9i果冻工厂成立联名小组，为品牌客户提供从开模到包装的一站式服务。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026</time>
+          <h3>面向年轻消费者发布新系列</h3>
+          <p>气泡果冻与低糖风味系列陆续上线，工厂开始以更鲜明的品牌形象与消费者直接对话。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="newsTitle" style="background:#fff;">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">FACTORY NEWS</span>
+        <h2 id="newsTitle">工厂动态与果冻资讯</h2>
+        <p class="lead">关于蘑菇9i果冻工厂的新品、产线与行业观察，都会在这里持续更新。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="news-item">
+          <div class="news-date"><strong>03</strong><span>2026.12</span></div>
+          <div>
+            <h3>冬季限定姜汁柚子果冻进入打样阶段</h3>
+            <p>针对冬季暖感风味需求，研发团队尝试将姜汁的微辛与柚子清香结合，果冻体感更厚重，预计年末开放渠道试销。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>21</strong><span>2026.11</span></div>
+          <div>
+            <h3>柔性产线新增异形模具快速换线模块</h3>
+            <p>新模块让异形果冻的换模时间明显缩短，品牌联名款的小批量定制交付周期进一步压缩，试产效率得到提升。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>09</strong><span>2026.11</span></div>
+          <div>
+            <h3>果冻包装减塑方案完成内部评审</h3>
+            <p>新的杯盖与外包材组合方案在保持密封性的同时减少塑料用量，后续将在部分礼盒果冻产品中优先应用。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>27</strong><span>2026.10</span></div>
+          <div>
+            <h3>蘑菇9i果冻工厂开放季度参观日</h3>
+            <p>面向合作渠道与媒体开放产线参观，介绍果冻从调配到灌装的完整流程，报名通道已在合作渠道同步开启。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于果冻工厂的常见问题</h2>
+        <p class="lead">合作前你可能会关心的问题，我们整理在这里。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">果冻定制的最小起订量是多少？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规杯装果冻定制起订量较低，异形开模款会根据模具与包装工艺单独评估。建议先提交需求，我们会给出打样与量产两套数量方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">从打样到出货一般需要多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规风味打样约72小时，确认样品后进入排产。量产周期与数量、包装形式相关，多数订单可在两到三周内完成出货。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">能否调整果冻的甜度与果汁含量？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。配方实验室支持低糖、减糖与高果汁含量方向调整，也会同步评估口感与货架稳定性的平衡点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否支持品牌联名与包装设计？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持。蘑菇9i果冻工厂的联名小组会参与造型、配色与包装结构讨论，让果冻产品与品牌视觉保持一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">果冻产品的储存条件是什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多数果冻产品建议阴凉干燥处存放，部分气泡与高果汁产品冷藏后风味更佳。具体条件会在包装与交付说明中标注。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Contact -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="cta">
+        <h2 id="contactTitle">和蘑菇9i果冻工厂一起，做一颗被记住的果冻</h2>
+        <p>无论你是想做品牌联名、渠道上新，还是希望为门店增加一款甜品加料，我们都可以从一次简单的沟通开始。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a href="mailto:hello@mushroom9i.example.com" class="btn btn-primary">发送合作需求</a>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制官网链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>蘑菇9i果冻工厂</h4>
+        <p style="color:#a9a3cc">以创意果冻研发与柔性生产为核心，为品牌与消费者提供好吃、好看、好玩的果冻产品与定制服务。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">工厂介绍</a></li>
+          <li><a href="#products">果冻产品</a></li>
+          <li><a href="#craft">制作工艺</a></li>
+          <li><a href="#news">工厂动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>业务方向</h4>
+        <ul>
+          <li>果冻定制与打样</li>
+          <li>品牌联名果冻</li>
+          <li>节庆礼盒果冻</li>
+          <li>餐饮甜品加料</li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>合作邮箱：hello@mushroom9i.example.com</li>
+          <li>工厂地址：创意产业园东区9号</li>
+          <li>参观预约：每周三、周五</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蘑菇9i果冻工厂 · 保留所有权利</span>
+      <span>创意果冻 · 果冻定制 · 潮流零食</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "蘑菇9i果冻工厂",
+  "url": "https://www.mushroom9i.example.com/",
+  "description": "蘑菇9i果冻工厂专注创意果冻研发与生产，提供果冻定制、潮流零食礼盒与品牌联名服务。",
+  "foundingDate": "2011",
+  "email": "hello@mushroom9i.example.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "创意产业园东区9号",
+    "addressCountry": "CN"
+  },
+  "makesOffer": [
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"蜜桃高果汁果冻"}},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"青提气泡爆汁果冻"}},
+    {"@type":"Offer","itemOffered":{"@type":"Product","name":"品牌联名异形果冻"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 产品标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var products = document.querySelectorAll('#productGrid .product');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var count = 0;
+      products.forEach(function(p){
+        var match = (f === 'all' || p.getAttribute('data-cat') === f);
+        p.classList.toggle('hidden', !match);
+        if(match) count++;
+      });
+      if(f !== 'all') showToast('已筛选出 ' + count + ' 款果冻产品');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(o){
+        o.classList.remove('open');
+        o.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        o.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('官网链接已复制，欢迎分享'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
