@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>福利福利院_公办社会福利院养老照护_老年养护机构</title>
+<meta name="description" content="福利福利院是专注长期照护的公办社会福利机构，提供老年养护、康复护理、失智照护与社区助老服务，专业团队与适老化环境为长者守护安稳生活。">
+<meta name="keywords" content="福利福利院,社会福利院,养老照护,老年养护机构,康复护理,社区助老">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="福利福利院_公办社会福利院养老照护_老年养护机构">
+<meta property="og:description" content="福利福利院提供老年养护、康复护理、失智照护与社区助老服务，让长者在这里过上有尊严的生活。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f6f6c;
+  --brand-dark:#0a4f4d;
+  --brand-light:#e3f2f1;
+  --accent:#c9762f;
+  --accent-light:#fbf0e4;
+  --ink:#1d2b2c;
+  --ink-soft:#4a5d5e;
+  --line:#d6e2e1;
+  --bg:#f6fafa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,111,108,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-dark);text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.1rem,2vw,1.3rem);}
+p{margin:0 0 1em;}
+ul{padding-left:1.2em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,250,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.28rem;font-weight:800;color:var(--brand-dark);
+  letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block;}
+nav.main{margin-left:auto;}
+nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+nav.main a{
+  display:block;padding:.45rem .7rem;border-radius:8px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#0f6f6c 0%,#12807a 45%,#0a4f4d 100%);
+  color:#eafaf9;
+  padding:clamp(2.5rem,6vw,4.5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(201,118,47,.28),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);color:#fff;margin-bottom:.5em;}
+.hero p{color:#d3f0ee;max-width:34em;}
+.hero .tag{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;
+}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.2rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(201,118,47,.35);}
+.btn-primary:hover{background:#b56625;color:#fff;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.5);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.18);color:#fff;text-decoration:none;}
+.hero-img{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);}
+.hero-img img{aspect-ratio:4/3;object-fit:cover;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem;position:relative;z-index:1;}
+.stat{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.9rem 1rem;text-align:center;}
+.stat strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2;}
+.stat span{font-size:.82rem;color:#bfe6e4;}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+section:nth-of-type(even){background:#fff;}
+.sec-head{max-width:56em;margin-bottom:1.8rem;}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;}
+.sec-head h2{color:var(--brand-dark);margin-top:.3em;}
+.sec-head p{color:var(--ink-soft);}
+
+/* cards */
+.grid{display:grid;gap:1.2rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 14px 34px rgba(15,111,108,.18);border-color:#bfe0dd;}
+.card img{aspect-ratio:16/10;object-fit:cover;}
+.card .body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column;}
+.card h3{color:var(--brand-dark);font-size:1.12rem;}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:.9rem;}
+.card .meta{margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.82rem;color:#6b8182;}
+.pill{background:var(--brand-light);color:var(--brand-dark);padding:.15rem .6rem;border-radius:999px;font-size:.78rem;font-weight:600;}
+.pill.accent{background:var(--accent-light);color:#9a5717;}
+
+/* filter & search */
+.tools{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;flex:1 1 260px;max-width:420px;}
+.search-box input{border:0;outline:0;font-size:.95rem;flex:1;background:transparent;color:var(--ink);font-family:inherit;}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem 1rem;cursor:pointer;font-size:.88rem;font-family:inherit;}
+.search-box button:hover{background:var(--brand-dark);}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.32rem .9rem;font-size:.86rem;cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-note{display:none;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:12px;padding:1.4rem;text-align:center;}
+
+/* article list */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center;box-shadow:var(--shadow);
+  transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:#bfe0dd;transform:translateX(4px);}
+.news-item h3{font-size:1.05rem;margin-bottom:.35em;color:var(--brand-dark);}
+.news-item p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+.news-item time{font-size:.82rem;color:#7b9091;display:block;margin-top:.4rem;}
+.acts{display:flex;flex-direction:column;gap:.4rem;align-items:flex-end;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.82rem;
+  cursor:pointer;color:var(--ink-soft);display:flex;align-items:center;gap:.3rem;font-family:inherit;
+  transition:all .18s;white-space:nowrap;
+}
+.act:hover{border-color:var(--accent);color:#9a5717;}
+.act.liked{background:var(--accent-light);border-color:var(--accent);color:#9a5717;font-weight:600;}
+.act.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:600;}
+.news-detail{grid-column:1/-1;border-top:1px dashed var(--line);margin-top:.8rem;padding-top:.8rem;font-size:.92rem;color:var(--ink-soft);display:none;}
+.news-detail.open{display:block;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;border:0;background:transparent;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  font-family:inherit;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-weight:700;transition:transform .2s;}
+.faq-item.open .faq-q::after{content:"－";}
+.faq-a{padding:0 1.2rem 1rem;color:var(--ink-soft);font-size:.94rem;display:none;}
+.faq-item.open .faq-a{display:block;}
+
+/* contact */
+.contact{background:linear-gradient(160deg,#0a4f4d,#0f6f6c);color:#dff3f2;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);}
+.contact h2{color:#fff;}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;margin-top:1rem;}
+.contact ul{list-style:none;padding:0;}
+.contact li{padding:.45rem 0;border-bottom:1px solid rgba(255,255,255,.16);}
+.contact li strong{color:#fff;}
+.contact .mini-map{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:1rem;font-size:.9rem;}
+.contact a{color:#ffd9b3;}
+
+/* footer */
+footer{background:#083b3a;color:#a8c9c8;padding:2.4rem 0 1.6rem;font-size:.9rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer li{margin-bottom:.35rem;}
+footer a{color:#a8c9c8;}
+footer a:hover{color:#fff;}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;text-align:center;color:#84a8a7;font-size:.84rem;}
+
+/* toast & backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);transition:all .3s;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.backtop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.2rem;cursor:pointer;display:none;
+  box-shadow:0 8px 22px rgba(15,111,108,.35);z-index:60;
+}
+.backtop.show{display:block;}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .burger{display:inline-block;margin-left:auto;}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 0;box-shadow:0 12px 24px rgba(0,0,0,.08);}
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.15rem;padding:0 4vw;}
+  nav.main a{padding:.7rem .5rem;border-bottom:1px solid var(--line);border-radius:0;}
+  .hero-grid,.contact-grid,.foot-grid{grid-template-columns:1fr;}
+  .g3,.g2{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:1fr;}
+  .acts{flex-direction:row;flex-wrap:wrap;justify-content:flex-start;}
+  .hero-img{order:-1;}
+}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><span class="dot"></span>福利福利院</div>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">机构概况</a></li>
+        <li><a href="#services">照护服务</a></li>
+        <li><a href="#news">院方动态</a></li>
+        <li><a href="#life">长者生活</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系方式</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰ 菜单</button>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag">公办社会福利机构 · 长期照护</span>
+      <h1>福利福利院，为长者守护有尊严的晚年生活</h1>
+      <p>福利福利院以“安心、专业、有温度”为服务底色，为高龄、失能、失智及术后康复长者提供全天候生活照料、医疗护理、康复训练与精神慰藉，让家属放心、让长者舒心。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">预约参观体验</a>
+        <a class="btn btn-ghost" href="#services">了解照护服务</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>380</strong><span>核定床位</span></div>
+        <div class="stat"><strong>24h</strong><span>护理值守</span></div>
+        <div class="stat"><strong>1:3</strong><span>部分专区护比</span></div>
+        <div class="stat"><strong>12年</strong><span>持续运营经验</span></div>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=900&q=70" alt="福利福利院护理人员在阳光房陪伴长者聊天" loading="eager" width="900" height="675">
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">About Us</div>
+      <h2>关于福利福利院</h2>
+      <p>福利福利院是一所面向社会开放的综合型社会福利机构，承担特困人员供养、社会长者托养、失能失智照护与社区居家助老延伸服务四大职能。院内设生活照护区、康复训练区、认知症照护专区、医务室与文化活动中心，为长者构建“医、养、康、社”一体的支持网络。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card reveal">
+        <img src="https://images.unsplash.com/photo-1516307365426-bea591f05011?auto=format&fit=crop&w=700&q=70" alt="福利福利院院区走廊与适老化扶手设施" loading="lazy" width="700" height="438">
+        <div class="body">
+          <span class="pill">适老化环境</span>
+          <h3>全场景无障碍设计</h3>
+          <p>院区通廊全程扶手、地面防滑、卫生间助浴椅与紧急呼叫按钮齐备，床头、走廊、卫生间三处联动呼叫，夜间巡房灯光柔和不刺眼，减少跌倒风险。</p>
+        </div>
+      </article>
+      <article class="card reveal">
+        <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=700&q=70" alt="福利福利院医务室护士为长者测量血压" loading="lazy" width="700" height="438">
+        <div class="body">
+          <span class="pill">医疗支持</span>
+          <h3>医养结合的双重保障</h3>
+          <p>院内医务室配备执业医师与护士，日常慢病管理、用药核对、压疮预防与血糖血压监测形成台账，并与属地综合医院建立绿色转诊通道。</p>
+        </div>
+      </article>
+      <article class="card reveal">
+        <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=700&q=70" alt="福利福利院社工组织长者开展手工活动" loading="lazy" width="700" height="438">
+        <div class="body">
+          <span class="pill accent">精神慰藉</span>
+          <h3>不只有照料，还有陪伴</h3>
+          <p>社工团队按周排布手工、合唱、园艺、怀旧疗法与生日会，新入住长者安排一对一适应期陪伴，帮助其建立院内社交关系与人际归属。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">Care Services</div>
+      <h2>照护服务与收费说明</h2>
+      <p>依据长者身体评估结果分级照护，服务内容与收费透明公示。您可以通过下方筛选与关键词检索快速找到适配的照护模块。</p>
+    </div>
+
+    <div class="tools reveal">
+      <div class="search-box">
+        <label for="svcSearch" class="sr-only" style="position:absolute;left:-9999px">搜索照护服务</label>
+        <input id="svcSearch" type="search" placeholder="搜索：失智照护、康复、助浴……" autocomplete="off">
+        <button type="button" id="svcSearchBtn">搜索</button>
+      </div>
+      <div class="chips" id="svcChips" role="tablist" aria-label="服务分类筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="life" type="button">生活照料</button>
+        <button class="chip" data-cat="med" type="button">医疗护理</button>
+        <button class="chip" data-cat="rehab" type="button">康复训练</button>
+        <button class="chip" data-cat="mind" type="button">心理社工</button>
+      </div>
+    </div>
+
+    <div class="grid g3" id="svcGrid">
+      <article class="card reveal" data-cat="life" data-key="生活照料 饮食 助浴 起居">
+        <div class="body">
+          <span class="pill">生活照料</span>
+          <h3>起居饮食与个人卫生</h3>
+          <p>制定个性化起居时间表，协助起床、更衣、如厕与夜间起夜；营养师按慢病情况配餐，糖尿病、低盐低脂、软烂半流质餐食各有备选，餐前餐后口腔护理同步记录。</p>
+        </div>
+      </article>
+      <article class="card reveal" data-cat="life" data-key="助浴 洗护 卧床">
+        <div class="body">
+          <span class="pill">生活照料</span>
+          <h3>专业助浴与皮肤护理</h3>
+          <p>针对卧床与关节受限长者提供床上擦浴、移位助浴与足部护理，全程使用升降浴椅与防滑垫，洗后涂覆润肤剂并检查骶尾、足跟等易压红部位。</p>
+        </div>
+      </article>
+      <article class="card reveal" data-cat="med" data-key="医疗 用药 慢病 血压 血糖">
+        <div class="body">
+          <span class="pill">医疗护理</span>
+          <h3>慢病管理与用药核对</h3>
+          <p>建立长者健康档案，每日测量血压、心率与体温，按医嘱分时段发药并当面核对，胰岛素注射、伤口换药等操作由护士完成并留痕。</p>
+        </div>
+      </article>
+      <article class="card reveal" data-cat="med" data-key="压疮 鼻饲 卧床 护理">
+        <div class="body">
+          <span class="pill">医疗护理</span>
+          <h3>卧床压疮预防与鼻饲照护</h3>
+          <p>每两小时协助翻身叩背，使用减压床垫与体位垫；鼻饲长者按营养液配方定时定量喂养，做好胃管固定与口腔清洁，降低误吸风险。</p>
+        </div>
+      </article>
+      <article class="card reveal" data-cat="rehab" data-key="康复 训练 行走 关节 术后">
+        <div class="body">
+          <span class="pill">康复训练</span>
+          <h3>术后与中风后康复训练</h3>
+          <p>康复师依据肢体功能评估制定训练计划，运用平衡站立、助行器步行、上下肢被动运动与手功能训练，循序渐进恢复肌力与日常生活能力。</p>
+        </div>
+      </article>
+      <article class="card reveal" data-cat="rehab" data-key="认知症 失智 记忆 疗法">
+        <div class="body">
+          <span class="pill">康复训练</span>
+          <h3>认知症照护专区</h3>
+          <p>小单元家庭式布局配合怀旧场景与色彩标识，减少迷路与焦虑；通过记忆训练、音乐疗法与手工活动延缓功能衰退，同时为家属提供照护指导。</p>
+        </div>
+      </article>
+      <article class="card reveal" data-cat="mind" data-key="心理 社工 陪伴 情绪 社交">
+        <div class="body">
+          <span class="pill">心理社工</span>
+          <h3>情绪疏导与社交重建</h3>
+          <p>社工定期开展个案谈心，识别孤独、焦虑与入住适应不良，组织小组活动与代际互动，鼓励长者参与院务议事，维持自我价值感。</p>
+        </div>
+      </article>
+      <article class="card reveal" data-cat="mind" data-key="家属 沟通 探视 活动 社区">
+        <div class="body">
+          <span class="pill">心理社工</span>
+          <h3>家属沟通与社区联动</h3>
+          <p>每月举办家属开放日与照护课堂，反馈长者饮食、睡眠与情绪变化；联合社区志愿者开展理发、读报与书法活动，保持院内外的情感连接。</p>
+        </div>
+      </article>
+      <article class="card reveal" data-cat="life" data-key="居家 上门 助老 社区">
+        <div class="body">
+          <span class="pill">社区助老</span>
+          <h3>居家上门与日间照料</h3>
+          <p>为周边社区长者提供上门助浴、助餐、代购与健康随访；日间照料中心提供午间托养与康复训练，缓解家庭照护压力，实现机构与居家服务衔接。</p>
+        </div>
+      </article>
+    </div>
+    <p class="empty-note" id="svcEmpty">没有找到匹配的照护服务，请更换关键词，或致电福利福利院咨询热线获得一对一推荐。</p>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">News & Updates</div>
+      <h2>院方动态与照护资讯</h2>
+      <p>持续记录福利福利院的日常、季节照护要点与长者故事。点击“展开全文”查看完整内容，点击爱心可点赞，点击星标可收藏。</p>
+    </div>
+    <div class="news-list" id="newsList">
+
+      <article class="news-item reveal">
+        <div>
+          <h3>冬季照护要点：保暖之外，更要防跌倒</h3>
+          <p>入冬后长者衣物增厚、肢体灵活度下降，跌倒风险明显上升。护理团队已加强夜间巡房频次，并在卫生间与阳台加装防滑垫。</p>
+          <time datetime="2026-12-03">2026年12月3日</time>
+        </div>
+        <div class="acts">
+          <button class="act like" type="button" data-count="46">♡ <span>46</span></button>
+          <button class="act save" type="button">☆ 收藏</button>
+          <button class="act toggle" type="button">展开全文</button>
+        </div>
+        <div class="news-detail">
+          <p>冬季是福利福利院照护压力最大的季节。长者汗液排出减少、皮肤干燥，摩擦力变化会削弱鞋底抓地效果；同时室内取暖造成空气干燥，呼吸道黏膜防御能力下降。为此院方将室内温度维持在20至24摄氏度，湿度保持在45%至60%之间。</p>
+          <p>衣物方面提倡“洋葱式穿衣”，内层吸湿中层保暖外层防风，避免因厚重外套导致步态不稳。护理人员每日协助长者检查鞋底磨损情况，建议选用包跟、防滑、有后帮的鞋款。夜间如厕时段安排巡视支援，床旁备呼叫器与感应夜灯，最大限度缩短长者独自行动距离。</p>
+        </div>
+      </article>
+
+      <article class="news-item reveal">
+        <div>
+          <h3>认知症照护专区扩容，新增18张家庭式床位</h3>
+          <p>专区采用小单元布局，配备怀旧走廊与安全庭院，帮助认知症长者减少焦虑，家属探视动线更清晰。</p>
+          <time datetime="2026-11-20">2026年11月20日</time>
+        </div>
+        <div class="acts">
+          <button class="act like" type="button" data-count="32">♡ <span>32</span></button>
+          <button class="act save" type="button">☆ 收藏</button>
+          <button class="act toggle" type="button">展开全文</button>
+        </div>
+        <div class="news-detail">
+          <p>扩容后的认知症专区分为四个生活单元，每个单元容纳八至十位长者，设有独立起居、用餐与活动空间。单元入口使用明显的色彩与图案标识，帮助长者依靠视觉线索识别“自己的家”。</p>
+          <p>走道尽头设置了环形动线，长者徘徊时可自然返回公共活动区而不会产生被困感。护理人员在单元内常驻，采用“引导而非纠正”的沟通方式，通过日常生活参与维持其自我照料能力。专区同时开放家属照护课堂，讲解有效对话技巧与居家环境改良建议。</p>
+        </div>
+      </article>
+
+      <article class="news-item reveal">
+        <div>
+          <h3>康复训练室完成设备更新，增设步态评估系统</h3>
+          <p>新增上肢训练机器人、平行杠与步态评估系统，为中风后及髋部术后长者提供更精细的康复记录。</p>
+          <time datetime="2026-11-08">2026年11月8日</time>
+        </div>
+        <div class="acts">
+          <button class="act like" type="button" data-count="27">♡ <span>27</span></button>
+          <button class="act save" type="button">☆ 收藏</button>
+          <button class="act toggle" type="button">展开全文</button>
+        </div>
+        <div class="news-detail">
+          <p>康复训练室位于院区一层，采光良好、地面铺设减震地胶。新引入的步态评估系统可记录步速、步幅与身体重心摆动，康复师据数据调整训练强度，让家属能直观看到功能改善曲线。</p>
+          <p>针对术后恢复期长者，康复计划分为床旁被动运动、坐位平衡、站立转移与辅助步行四个阶段，每阶段设有达标标准与替代动作。训练过程强调“不追求快，只追求稳”，避免因过度训练引发关节不适。</p>
+        </div>
+      </article>
+
+      <article class="news-item reveal">
+        <div>
+          <h3>社区助老月：上门服务覆盖周边六个社区</h3>
+          <p>本月上门助浴、助餐与健康随访累计服务180户家庭，同步开展居家防跌倒排查。</p>
+          <time datetime="2026-10-26">2026年10月26日</time>
+        </div>
+        <div class="acts">
+          <button class="act like" type="button" data-count="19">♡ <span>19</span></button>
+          <button class="act save" type="button">☆ 收藏</button>
+          <button class="act toggle" type="button">展开全文</button>
+        </div>
+        <div class="news-detail">
+          <p>社区助老月活动中，福利福利院将服务半径延伸至周边多个社区，为独居与空巢长者建立家庭健康档案。工作人员逐户查看卫生间扶手牢固程度、浴室踏垫是否位移、夜间照明是否充足。</p>
+          <p>在健康随访中，护士提醒长者按时复诊并整理药盒，避免重复用药。对于照护压力较大的家庭，院方也开放日间照料中心体验名额，让家属有喘息时间，同时帮助长者提前熟悉院内环境。</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="life">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">Life Here</div>
+      <h2>长者的一天，从一份热气腾腾的早餐开始</h2>
+      <p>福利福利院希望这里的每一天既规律又鲜活。清晨巡房、上午康复与活动、午后小憩与手工、傍晚散步与读报，节奏舒缓但不沉闷。</p>
+    </div>
+    <div class="grid g2">
+      <article class="card reveal">
+        <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=760&q=70" alt="福利福利院长者在餐厅享用营养早餐" loading="lazy" width="760" height="475">
+        <div class="body">
+          <h3>一日三餐与饮食关怀</h3>
+          <p>早餐以软粥、蒸蛋与豆浆为主，午晚餐两荤两素一汤，厨师与营养师共同排布周菜谱。对于咀嚼困难的长者，餐食会改为细碎软烂做法，同时保留食材本色与风味。餐桌位置相对固定，熟悉的面孔让用餐更放松。</p>
+        </div>
+      </article>
+      <article class="card reveal">
+        <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=760&q=70" alt="福利福利院长者在庭院中晒太阳散步" loading="lazy" width="760" height="475">
+        <div class="body">
+          <h3>庭院散步与阳光时光</h3>
+          <p>院内庭院设有环形步道与休憩长椅，天气晴好时护理人员会陪同年长者在户外活动二十分钟。晒太阳有助于维持情绪与睡眠节律，散步本身也是一次自然的体能训练。志愿者常在这里陪长者下棋、读报。</p>
+        </div>
+      </article>
+      <article class="card reveal">
+        <img src="https://images.unsplash.com/photo-1516841273335-e39b37888115?auto=format&fit=crop&w=760&q=70" alt="福利福利院活动室内长者参加手工与合唱活动" loading="lazy" width="760" height="475">
+        <div class="body">
+          <h3>上午活动与兴趣小组</h3>
+          <p>活动室里每周排布合唱、书法、剪纸与园艺小组。对于手部功能尚可的长者，手工活动既是趣味也是训练；对于认知症长者，怀旧物品与老歌辨析往往能唤起清晰记忆与交流欲望。</p>
+        </div>
+      </article>
+      <article class="card reveal">
+        <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=760&q=70" alt="福利福利院卧室整洁床铺与紧急呼叫装置" loading="lazy" width="760" height="475">
+        <div class="body">
+          <h3>安静整洁的居住空间</h3>
+          <p>居室以两人间与三人间为主，配可调床头与呼叫按钮，床头柜留有家庭照片摆放位置。护理团队每日通风整理，尊重长者对物品摆放的偏爱，允许他们带来熟悉的被褥与常看的书。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">FAQ</div>
+      <h2>常见问题解答</h2>
+      <p>关于入住流程、照护分级与探视安排，这里整理了家属最常询问的问题。</p>
+    </div>
+    <div class="reveal">
+      <div class="faq-item">
+        <button class="faq-q" type="button">入住福利福利院需要准备哪些材料？</button>
+        <div class="faq-a">需要准备长者身份证、户口本、近三个月内的体检报告或出院小结、既往病史与用药清单，以及监护人身份证明。评估当天由医师与护士共同完成身体功能与认知状况评估，据此确定照护等级和服务方案。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">照护等级是如何划分的？</button>
+        <div class="faq-a">参照日常生活自理能力，福利福利院将照护分为自理、半自理、失能一级与失能二级，另设认知症照护专区。评估维度包括进食、穿衣、如厕、转移、行走、洗澡六项日常活动能力，以及精神状态与跌倒风险。等级每季度复评一次，如长者身体状况变化也会随时调整。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">家属可以随时来探视吗？</button>
+        <div class="faq-a">探视时间为每日上午九点至晚八点，需在门卫处登记。节日与生日当天院方会安排集体庆祝，欢迎家属提前预约参与。为避免影响长者用餐与午休，建议避开十一点至十二点半、下午两点至三点半两个时段。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">长者可以带自己习惯的物品入住吗？</button>
+        <div class="faq-a">可以。建议携带身份证明、常用衣物、防滑鞋、洗漱用品与熟悉的小件物品。出于安全考虑，大功率电器、明火设备与易碎玻璃制品不建议带入，轮椅、助行器可自行携带或由院内协助调配。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">需要急诊时如何处理？</button>
+        <div class="faq-a">院内有医务室与夜间值守护士，发现急症会立即进行初步处置并联系家属，同时通过绿色通道送往合作医院。居室与卫生间均装有呼叫按钮，夜间巡视每两小时一次，重点区域加密巡视。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact reveal">
+      <h2>参观与咨询</h2>
+      <p>欢迎预约到院参观，实地了解福利福利院的居室、康复训练室与活动空间。参观全程有工作人员陪同讲解，可选择工作日或周末时段。</p>
+      <div class="contact-grid">
+        <div>
+          <ul>
+            <li><strong>咨询电话：</strong>400-000-0000</li>
+            <li><strong>服务时间：</strong>每日 08:00 - 20:00</li>
+            <li><strong>院区地址：</strong>城市新区康乐路 88 号</li>
+            <li><strong>停车提示：</strong>院内设有探视停车位，入口处登记即可</li>
+            <li><strong>公共交通：</strong>地铁 3 号线康乐路站步行约 600 米</li>
+          </ul>
+          <div style="margin-top:1rem;display:flex;gap:.7rem;flex-wrap:wrap;">
+            <a class="btn btn-primary" href="tel:4000000000">一键拨打咨询</a>
+            <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+          </div>
+        </div>
+        <div class="mini-map">
+          <h3 style="color:#fff;font-size:1.05rem;">到院路线提示</h3>
+          <p>从康乐路主入口进入后，沿指示牌前行约 120 米即可到达接待大厅。行动不便的长者可提前致电，我们将安排工作人员至门口协助；携带轮椅的家属可从无障碍坡道直接进入。</p>
+          <p style="margin-bottom:0;">如需了解床位情况或照护方案，可直接在服务台登记，由社工与护理主管共同接待。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>福利福利院</h4>
+        <p>综合型社会福利机构，承担特困人员供养、社会长者托养、失能失智照护与社区居家助老服务，以专业与温度陪伴每一位长者。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">机构概况</a></li>
+          <li><a href="#services">照护服务</a></li>
+          <li><a href="#news">院方动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>电话：400-000-0000</li>
+          <li>地址：城市新区康乐路 88 号</li>
+          <li>邮箱：care@fuliwelfare.example</li>
+          <li>服务时间：每日 08:00 - 20:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 福利福利院 · 公办社会福利机构 · 页面信息仅供了解服务参考</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backtop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SocialServiceOrganization",
+  "name": "福利福利院",
+  "alternateName": "公办社会福利院",
+  "description": "福利福利院是专注长期照护的公办社会福利机构，提供老年养护、康复护理、失智照护与社区助老服务。",
+  "url": "https://www.example.com/fuli-fuwuyuan/",
+  "telephone": "400-000-0000",
+  "email": "care@fuliwelfare.example",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "康乐路 88 号",
+    "addressLocality": "城市新区",
+    "addressCountry": "CN"
+  },
+  "openingHours": "Mo-Su 08:00-20:00",
+  "areaServed": "城市及周边社区",
+  "serviceType": ["老年养护", "康复护理", "失智照护", "居家助老"]
+}
+</script>
+
+<script>
+(function(){
+  var nav = document.getElementById('mainNav');
+  var burger = document.getElementById('burger');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.matchMedia('(max-width:768px)').matches){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* service filter */
+  var chips = document.querySelectorAll('#svcChips .chip');
+  var cards = document.querySelectorAll('#svcGrid .card');
+  var searchInput = document.getElementById('svcSearch');
+  var emptyNote = document.getElementById('svcEmpty');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(c){
+      var catOk = (currentCat === 'all' || c.dataset.cat === currentCat);
+      var text = (c.textContent + ' ' + c.dataset.key).toLowerCase();
+      var kwOk = (!kw || text.indexOf(kw) !== -1);
+      var show = catOk && kwOk;
+      c.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      ch.classList.add('active');
+      currentCat = ch.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('svcSearchBtn').addEventListener('click', function(){
+    applyFilter();
+    var kw = searchInput.value.trim();
+    showToast(kw ? '已按“' + kw + '”筛选照护服务' : '已显示全部照护服务');
+  });
+
+  /* news interactions */
+  document.querySelectorAll('.news-item').forEach(function(item){
+    var likeBtn = item.querySelector('.like');
+    var saveBtn = item.querySelector('.save');
+    var toggleBtn = item.querySelector('.toggle');
+    var detail = item.querySelector('.news-detail');
+
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var num = parseInt(likeBtn.dataset.count, 10);
+        var liked = likeBtn.classList.toggle('liked');
+        num = liked ? num + 1 : num - 1;
+        likeBtn.dataset.count = num;
+        likeBtn.querySelector('span').textContent = num;
+        likeBtn.innerHTML = (liked ? '♥ ' : '♡ ') + '<span>' + num + '</span>';
+        likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+        showToast(liked ? '感谢支持，已点赞' : '已取消点赞');
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('saved');
+        saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已收藏这篇动态' : '已取消收藏');
+      });
+    }
+    if(toggleBtn && detail){
+      toggleBtn.addEventListener('click', function(){
+        var open = detail.classList.toggle('open');
+        toggleBtn.textContent = open ? '收起全文' : '展开全文';
+      });
+    }
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      item.classList.toggle('open');
+    });
+  });
+
+  /* copy link */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('页面链接已复制，可分享给家人');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); showToast('页面链接已复制，可分享给家人'); }
+        catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* back to top */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backtop.classList.add('show'); }
+    else { backtop.classList.remove('show'); }
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* reveal on scroll */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
