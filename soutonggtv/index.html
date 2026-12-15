@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>搜同gtv网页版_搜同gtv网页版入口与功能解析_搜同gtv网页版体验指南</title>
+<meta name="description" content="搜同gtv网页版官方介绍：覆盖搜同gtv网页版入口、功能解析、使用指南与常见问题，帮助用户快速了解搜同gtv网页版的多端体验。">
+<meta name="keywords" content="搜同gtv网页版,搜同gtv网页版入口,搜同gtv网页版功能,搜同gtv网页版指南">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "搜同gtv网页版",
+      "url": "https://example.com/",
+      "description": "搜同gtv网页版品牌官方网站，提供入口、功能解析与使用指南。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "搜同gtv网页版",
+      "url": "https://example.com/",
+      "logo": "https://example.com/logo.png",
+      "sameAs": ["https://example.com/about"]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-dark:#16379b;
+  --brand-soft:#e8eeff;
+  --accent:#f5a623;
+  --ink:#141a26;
+  --muted:#5a6478;
+  --line:#dfe4ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(20,26,38,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,1.2rem + 2.4vw,2.7rem)}
+h2{font-size:clamp(1.35rem,1.05rem + 1.2vw,1.9rem)}
+h3{font-size:clamp(1.08rem,.95rem + .5vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:clamp(1rem,.9rem + .5vw,1.25rem);color:var(--ink)}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#5f86ff);
+  color:#fff;display:grid;place-items:center;font-size:.82rem;letter-spacing:.5px;
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.5rem .75rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;color:var(--ink);
+  font-size:.95rem;font-weight:500;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.main-nav a[aria-current="page"]{background:var(--brand);color:#fff}
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(95,134,255,.22),transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,#eef3ff 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,1.4rem + 4vw,4.6rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,2vw,2.6rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid #cfd9f7;color:var(--brand-dark);
+  border-radius:999px;padding:.22rem .8rem;font-size:.83rem;font-weight:600;margin-bottom:1rem;
+}
+.lead{font-size:clamp(1rem,.95rem + .35vw,1.14rem);color:var(--muted);max-width:60ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-block;border-radius:11px;padding:.68rem 1.15rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.96rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,79,216,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#c6d3f6}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-badge{
+  position:absolute;left:-10px;bottom:-16px;background:var(--card);
+  border:1px solid var(--line);border-radius:12px;padding:.55rem .85rem;box-shadow:var(--shadow);
+  font-size:.85rem;font-weight:600;color:var(--brand-dark);
+}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.8rem .9rem}
+.stat strong{display:block;font-size:clamp(1.1rem,1rem + .8vw,1.6rem);color:var(--brand-dark)}
+.stat span{font-size:.84rem;color:var(--muted)}
+/* sections */
+section{padding:clamp(2rem,1.5rem + 3vw,3.8rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.6rem}
+.section-head p{color:var(--muted);margin-bottom:0}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.15rem;box-shadow:0 2px 6px rgba(20,26,38,.04);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d3f6}
+.card h3{margin-bottom:.4rem}
+.card p:last-child{margin-bottom:0}
+.icon-chip{
+  width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;margin-bottom:.7rem;font-size:1rem;
+}
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,2vw,2.4rem);align-items:center}
+.split img{border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow)}
+.tick{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.tick li{position:relative;padding-left:1.7rem;color:var(--muted)}
+.tick li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;width:1.25rem;height:1.25rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:.78rem;display:grid;place-items:center;font-weight:800;
+}
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.62rem .9rem .62rem 2.2rem;border-radius:11px;border:1px solid #c6d3f6;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:3px solid rgba(31,79,216,.16)}
+.search-box .ico{position:absolute;left:.75rem;top:50%;transform:translateY(-50%);color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid #c6d3f6;background:#fff;color:var(--brand-dark);border-radius:999px;
+  padding:.35rem .9rem;font-size:.88rem;cursor:pointer;font-weight:600;
+}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:hover{background:var(--brand-soft)}
+.topic-card{display:flex;flex-direction:column;gap:.5rem}
+.topic-media{
+  aspect-ratio:16/10;border-radius:12px;overflow:hidden;background:#e9eefb;
+}
+.topic-media img{width:100%;height:100%;object-fit:cover}
+.topic-meta{font-size:.8rem;color:var(--muted);display:flex;justify-content:space-between;gap:.5rem}
+.topic-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem}
+.mini-btn{
+  flex:1;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.4rem .5rem;
+  font-size:.85rem;cursor:pointer;color:var(--muted);font-weight:600;transition:all .18s ease;
+}
+.mini-btn:hover{border-color:#c6d3f6;color:var(--brand-dark)}
+.mini-btn.active{background:var(--brand-soft);color:var(--brand-dark);border-color:#c6d3f6}
+.empty{color:var(--muted);padding:1.2rem;text-align:center;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;position:relative}
+.step::before{
+  counter-increment:s;content:counter(s);position:absolute;top:-14px;left:1rem;
+  width:34px;height:34px;border-radius:10px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:1rem;box-shadow:0 6px 14px rgba(31,79,216,.28);
+}
+.step h3{margin-top:.9rem}
+/* faq */
+.faq{display:grid;gap:.7rem}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .95rem}
+summary{cursor:pointer;font-weight:700;padding:.8rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-weight:800;font-size:1.1rem;transition:transform .18s ease}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);padding-bottom:.7rem;margin:0}
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,#4e79f0);
+  color:#fff;border-radius:18px;padding:clamp(1.4rem,1rem + 2.4vw,2.6rem);display:flex;
+  flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:rgba(255,255,255,.88);margin:0;max-width:55ch}
+.cta-band .btn-ghost{background:#fff;color:var(--brand-dark);border-color:#fff}
+.cta-band .btn-ghost:hover{background:#eaf0ff}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta-band .btn-primary:hover{background:#eaf0ff}
+/* footer */
+.site-footer{background:#101827;color:#c7d0e2;padding:clamp(2rem,1.6rem + 2vw,3rem) 0 1.2rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.92rem}
+.site-footer a{color:#c7d0e2}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.85rem;color:#93a0ba}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#101827;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.9rem;z-index:120;
+  transition:opacity .25s ease,transform .25s ease;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(16,24,39,.55);display:none;place-items:center;z-index:130;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-panel{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.4rem;box-shadow:var(--shadow);
+  max-height:86vh;overflow:auto;
+}
+.modal-panel h3{margin-bottom:.6rem}
+.modal-close{
+  margin-left:auto;display:block;background:var(--brand-soft);border:0;color:var(--brand-dark);
+  border-radius:9px;padding:.35rem .7rem;cursor:pointer;font-weight:700;
+}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);font-weight:800;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid,.split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4%;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.65rem .7rem}
+  .stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{left:.6rem;bottom:-14px}
+  .cta-band{padding:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="搜同gtv网页版首页">
+      <span class="mark" aria-hidden="true">GTV</span>
+      <span>搜同gtv网页版</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="page">首页</a></li>
+        <li><a href="#features">产品特性</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#topics">内容专题</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">品牌说明</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">品牌官网 · 网页版服务平台</span>
+        <h1>搜同gtv网页版，一站式了解入口与功能体验</h1>
+        <p class="lead">搜同gtv网页版是面向桌面与移动浏览器的轻量访问方案，围绕内容检索、分区浏览、账号同步与播放体验持续优化。本页汇总搜同gtv网页版入口说明、核心功能、使用步骤与常见问题，帮助新老用户在浏览器中快速熟悉搜同gtv网页版的完整能力。</p>
+        <p class="lead">相比反复安装客户端，搜同gtv网页版强调“打开即用”的访问逻辑：无需复杂配置，一次了解即可上手；界面分区清晰，检索结果直观，弱网环境下也能保持稳定的加载节奏。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">查看内容专题</a>
+          <a class="btn btn-ghost" href="#guide">阅读使用指南</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>12+</strong><span>功能分区与检索维度</span></div>
+          <div class="stat"><strong>3 端</strong><span>桌面、平板、手机浏览器适配</span></div>
+          <div class="stat"><strong>2026</strong><span>体验持续迭代，指南同步更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/gtvwebhero/880/620" alt="搜同gtv网页版在桌面浏览器中的界面展示与分区导航" width="880" height="620" loading="eager">
+        <figcaption class="hero-badge">网页版界面示意 · 分区导航清晰</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>搜同gtv网页版的核心功能解析</h2>
+        <p>搜同gtv网页版把常见操作压缩进少量步骤：找入口、选分区、看结果、做收藏。以下六项特性是用户反馈中最常提到的部分，也是搜同gtv网页版区别于普通网页入口的关键。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">01</div>
+          <h3>直达式入口</h3>
+          <p>搜同gtv网页版入口以浏览器书签与二级页面为主，用户可将常用入口保存在书签栏，减少重复输入地址的麻烦。入口页同时提供分区速览，方便判断当前版本状态。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">02</div>
+          <h3>多维度检索</h3>
+          <p>关键词检索、标签筛选与时间排序并行，搜同gtv网页版的检索结果支持快速二次过滤。对常查内容可建立固定标签，避免每次从头翻找。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">03</div>
+          <h3>流式响应布局</h3>
+          <p>搜同gtv网页版采用相对单位与弹性栅格，窗口缩放时分区自动重排，小屏设备上导航折叠为菜单按钮，保证触控目标的可用面积。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">04</div>
+          <h3>收藏与历史</h3>
+          <p>收藏夹与最近浏览记录帮助用户衔接中断的会话。搜同gtv网页版在列表卡片上直接提供收藏按钮，状态切换即时可见，减少跳转层级。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">05</div>
+          <h3>弱网友好</h3>
+          <p>搜同gtv网页版对图片与列表采用分批加载策略，网络波动时优先呈现文字结构与分区标题，避免白屏等待，便于用户判断是否继续浏览。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">06</div>
+          <h3>清晰提示反馈</h3>
+          <p>复制链接、收藏、点赞等操作都有明确的视觉反馈。搜同gtv网页版通过轻量提示条告知结果，让用户在网页端也能获得接近客户端的确认感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPLIT -->
+  <section>
+    <div class="wrap split">
+      <div>
+        <h2>为什么搜同gtv网页版适合日常浏览器访问</h2>
+        <p>对多数用户来说，浏览器是使用频率最高的工具。搜同gtv网页版围绕这一习惯设计：不强制安装，不占用本地空间，切换设备时只需重新打开页面即可继续。它在功能完整度与访问成本之间取得平衡，尤其适合临时使用、共享设备和跨平台办公等场景。</p>
+        <p>在内容组织上，搜同gtv网页版将常用操作前置：顶部保持主导航，分区卡片承担分类说明，列表页提供筛选与排序。初次使用的用户不需要记忆复杂的路径，按照页面提示即可完成从检索到查看的闭环。</p>
+        <ul class="tick">
+          <li>无需安装即可访问，降低设备负担</li>
+          <li>分区命名统一，检索路径一致</li>
+          <li>列表卡片支持收藏与筛选联动</li>
+          <li>响应式排版，小屏浏览不挤压</li>
+        </ul>
+      </div>
+      <img src="https://picsum.photos/seed/gtvwebbrowser/720/560" alt="搜同gtv网页版在浏览器中的分区列表与筛选工具条" width="720" height="560" loading="lazy">
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>搜同gtv网页版使用指南：四步完成初次上手</h2>
+        <p>下面以典型访问路径为例，说明搜同gtv网页版从打开到完成一次检索的操作顺序。步骤之间没有强制依赖，熟悉后可自由跳转。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确认访问环境</h3>
+          <p>使用较新版本的桌面或移动浏览器，确认页面完整加载。搜同gtv网页版入口页会显示当前分区概览，若出现排版异常，优先检查浏览器缩放比例与缓存状态。</p>
+        </article>
+        <article class="step">
+          <h3>选择分区与标签</h3>
+          <p>根据目的选择对应分区，或在工具条中点击标签进行筛选。搜同gtv网页版会把标签与结果数量同步显示，减少无效点击。</p>
+        </article>
+        <article class="step">
+          <h3>关键词精确定位</h3>
+          <p>在搜索框输入更具体的关键词，结果会即时收窄。建议先宽后窄，配合时间排序与标签组合使用，提高定位效率。</p>
+        </article>
+        <article class="step">
+          <h3>收藏并延续会话</h3>
+          <p>遇到需要回看的内容点击收藏，状态会立即变化；返回时可用收藏入口快速找到。搜同gtv网页版希望把中断成本降到最低。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>搜同gtv网页版内容专题</h2>
+        <p>以下专题围绕搜同gtv网页版入口、功能、适配与体验展开，可按标签筛选或直接搜索关键词。点击卡片上的按钮可切换收藏与点赞状态，操作结果会即时反馈。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <label class="skip" for="topicSearch">搜索专题</label>
+          <input id="topicSearch" type="search" placeholder="搜索专题，例如：入口、适配、功能" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="专题标签筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="入口" aria-pressed="false">入口</button>
+          <button class="chip" type="button" data-filter="功能" aria-pressed="false">功能</button>
+          <button class="chip" type="button" data-filter="适配" aria-pressed="false">适配</button>
+          <button class="chip" type="button" data-filter="体验" aria-pressed="false">体验</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="topicGrid">
+        <article class="card topic-card" data-tags="入口 功能">
+          <div class="topic-media"><img src="https://picsum.photos/seed/gtventry/640/400" alt="搜同gtv网页版入口页面与书签保存示意" width="640" height="400" loading="lazy"></div>
+          <div class="topic-meta"><span>入口</span><span>2026-11-28</span></div>
+          <h3>搜同gtv网页版入口的正确保存方式</h3>
+          <p>将搜同gtv网页版入口加入书签栏并命名，避免依赖搜索转跳。入口页的分区概览还能帮助判断服务是否正常，减少重复尝试。</p>
+          <div class="topic-actions">
+            <button class="mini-btn like-btn" type="button" data-likes="126">👍 有用 126</button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card topic-card" data-tags="功能">
+          <div class="topic-media"><img src="https://picsum.photos/seed/gtvsearch/640/400" alt="搜同gtv网页版检索框与标签筛选联动界面" width="640" height="400" loading="lazy"></div>
+          <div class="topic-meta"><span>功能</span><span>2026-11-19</span></div>
+          <h3>检索与标签联动：把结果缩小到可读范围</h3>
+          <p>搜同gtv网页版支持关键词与标签叠加过滤。先选分区再输入关键词，通常比直接大范围搜索更快得到稳定结果，适合目标明确的访问场景。</p>
+          <div class="topic-actions">
+            <button class="mini-btn like-btn" type="button" data-likes="98">👍 有用 98</button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card topic-card" data-tags="适配">
+          <div class="topic-media"><img src="https://picsum.photos/seed/gtvmobile/640/400" alt="搜同gtv网页版在手机浏览器上的响应式排版" width="640" height="400" loading="lazy"></div>
+          <div class="topic-meta"><span>适配</span><span>2026-11-11</span></div>
+          <h3>移动端适配：小屏下的导航与触控细节</h3>
+          <p>窄屏时主导航折叠为菜单按钮，卡片间距与字号按视口比例调整。搜同gtv网页版在移动端的重点是把可点击区域做大，减少误触。</p>
+          <div class="topic-actions">
+            <button class="mini-btn like-btn" type="button" data-likes="87">👍 有用 87</button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card topic-card" data-tags="体验 功能">
+          <div class="topic-media"><img src="https://picsum.photos/seed/gtvfav/640/400" alt="搜同gtv网页版收藏状态切换与提示反馈" width="640" height="400" loading="lazy"></div>
+          <div class="topic-meta"><span>体验</span><span>2026-10-30</span></div>
+          <h3>收藏与历史：让中断的浏览可以继续</h3>
+          <p>收藏按钮状态清晰，切换后即时反馈；最近浏览帮助回到上次位置。搜同gtv网页版的这套设计适合碎片时间使用，不必一次看完。</p>
+          <div class="topic-actions">
+            <button class="mini-btn like-btn" type="button" data-likes="74">👍 有用 74</button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card topic-card" data-tags="体验 适配">
+          <div class="topic-media"><img src="https://picsum.photos/seed/gtvweaknet/640/400" alt="搜同gtv网页版弱网环境下的分批加载示意" width="640" height="400" loading="lazy"></div>
+          <div class="topic-meta"><span>体验</span><span>2026-10-18</span></div>
+          <h3>弱网环境下的加载策略与等待提示</h3>
+          <p>列表优先呈现文字结构，图片分批加载。搜同gtv网页版在网络波动时保留分区标题与筛选条，让用户能判断是继续等待还是换用关键词。</p>
+          <div class="topic-actions">
+            <button class="mini-btn like-btn" type="button" data-likes="65">👍 有用 65</button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card topic-card" data-tags="入口 适配">
+          <div class="topic-media"><img src="https://picsum.photos/seed/gtvshare/640/400" alt="搜同gtv网页版链接复制与分享提示界面" width="640" height="400" loading="lazy"></div>
+          <div class="topic-meta"><span>入口</span><span>2026-10-06</span></div>
+          <h3>链接复制与分享：把入口准确交给同伴</h3>
+          <p>复制当前页面链接后会给出明确提示，避免误以为未复制成功。搜同gtv网页版建议分享时同时说明分区名称，减少对方再次检索的成本。</p>
+          <div class="topic-actions">
+            <button class="mini-btn like-btn" type="button" data-likes="58">👍 有用 58</button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有匹配的专题，请调整关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap split">
+      <img src="https://picsum.photos/seed/gtvabout/720/520" alt="搜同gtv网页版品牌说明页面与团队协作场景" width="720" height="520" loading="lazy">
+      <div>
+        <h2>关于搜同gtv网页版：坚持清晰、稳定与可读</h2>
+        <p>搜同gtv网页版把“少一步操作”作为设计原则：能在一个页面完成的，不拆成两次跳转；能用状态提示说明的，不依赖弹窗打断。页面结构遵循语义化标签，标题层级与导航顺序保持一致，便于浏览器与辅助技术理解内容。</p>
+        <p>在性能方面，搜同gtv网页版控制首屏资源体积，图片统一设置自适应宽度与懒加载属性，动画幅度克制，并在用户偏好减少动态效果时自动关闭过渡。配色采用蓝色主色与中性灰文本，正文对比度满足可读性要求。</p>
+        <p>内容运营上，搜同gtv网页版的专题会随功能更新同步修订，日期与说明一并展示，避免出现与当前版本不符的旧描述。用户反馈主要集中在入口保存、移动端导航和筛选效率三方面，也已逐步体现在页面交互中。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" type="button" id="copyBtn">复制当前链接</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享到社交平台</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>搜同gtv网页版常见问题</h2>
+        <p>以下问题来自实际使用过程中的高频疑问，内容与搜同gtv网页版的入口、检索、适配和反馈机制相关，点击即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>搜同gtv网页版和客户端有什么区别？</summary>
+          <p>搜同gtv网页版以浏览器为载体，无需安装，打开即可使用，适合临时访问和跨设备场景；客户端在本地缓存与通知能力上更强。两者在核心检索与分区浏览逻辑上保持一致，可互补使用。</p>
+        </details>
+        <details>
+          <summary>搜同gtv网页版入口打不开时应该先检查什么？</summary>
+          <p>先确认浏览器网络状态与页面是否完整加载，再检查地址是否有多余字符或错误字符，之后清理缓存重试。若仍无法访问，可尝试切换网络环境，并通过品牌说明区的反馈入口提交问题描述。</p>
+        </details>
+        <details>
+          <summary>如何在搜同gtv网页版中更快找到目标内容？</summary>
+          <p>建议先用标签确定分区范围，再输入较具体的关键词，并结合时间排序缩小结果。反复使用同一组条件时，可直接保存为书签，减少重复选择标签的步骤。</p>
+        </details>
+        <details>
+          <summary>搜同gtv网页版在手机上显示不全怎么办？</summary>
+          <p>页面采用响应式布局，正常情况会自动重排。若显示异常，可先将浏览器缩放比例恢复默认，再刷新页面；横屏与竖屏切换后，导航折叠状态会自动同步。</p>
+        </details>
+        <details>
+          <summary>收藏和点赞的数据会保留吗？</summary>
+          <p>在当前浏览器会话内，收藏与点赞状态会即时更新并显示在按钮上，刷新页面后以页面初始状态为准。若希望长期保存，建议同时使用浏览器书签记录对应入口。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把搜同gtv网页版加入你的浏览器收藏</h2>
+          <p>保存本页即可随时查看搜同gtv网页版的功能说明、使用指南与专题更新，新内容会按板块补充。</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-primary" type="button" id="copyBtn2">复制链接</button>
+          <a class="btn btn-ghost" href="#top">回到顶部</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>搜同gtv网页版</h3>
+        <p style="font-size:.92rem">搜同gtv网页版品牌说明与使用指南站点，围绕搜同gtv网页版入口、功能与多端适配提供持续更新的信息。页面内容按专题归档，便于检索与回看。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#features">产品特性</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#topics">内容专题</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门专题</h3>
+        <ul>
+          <li><a href="#topics">搜同gtv网页版入口保存</a></li>
+          <li><a href="#topics">检索与标签联动</a></li>
+          <li><a href="#topics">移动端适配细节</a></li>
+          <li><a href="#topics">弱网加载策略</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#about">品牌说明</a></li>
+          <li><button class="mini-btn" type="button" id="reportBtn" style="width:100%">问题反馈</button></li>
+          <li><button class="mini-btn" type="button" id="authorBtn" style="width:100%">编辑团队信息</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 搜同gtv网页版 · 品牌官方网站</span>
+      <span>页面更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" type="button" id="modalClose">关闭</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.matchMedia('(max-width:768px)').matches){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  /* 专题搜索与标签筛选 */
+  var grid = document.getElementById('topicGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.topic-card'));
+  var searchInput = document.getElementById('topicSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = activeFilter === 'all' || tags.indexOf(activeFilter.toLowerCase()) !== -1;
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var base = parseInt(like.dataset.likes, 10);
+      var isActive = like.classList.toggle('active');
+      like.textContent = '👍 有用 ' + (isActive ? base + 1 : base);
+      showToast(isActive ? '已标记为有用' : '已取消标记');
+      return;
+    }
+    var fav = e.target.closest('.fav-btn');
+    if(fav){
+      var on = fav.getAttribute('aria-pressed') === 'true';
+      fav.setAttribute('aria-pressed', on ? 'false' : 'true');
+      fav.classList.toggle('active', !on);
+      fav.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏');
+    }
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+  document.getElementById('copyBtn2').addEventListener('click', copyLink);
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var text = '搜同gtv网页版：入口、功能与使用指南，值得收藏。';
+    if(navigator.share){
+      navigator.share({ title: document.title, text: text, url: window.location.href })
+        .then(function(){ showToast('分享成功'); })
+        .catch(function(){ showToast('已取消分享'); });
+    }else{
+      showToast('请复制链接后分享给同伴');
+    }
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeModal(); });
+
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('编辑团队信息',
+      '<p>搜同gtv网页版内容编辑组负责本页的功能解析、使用指南与常见问题整理，并根据版本迭代同步修订描述。</p>' +
+      '<p>最近更新：2026-12-03</p>' +
+      '<p>反馈方向包括入口保存方式、检索筛选效率与移动端导航体验，欢迎通过页面底部反馈入口提交建议。</p>');
+  });
+
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('问题反馈',
+      '<p>请描述你遇到的问题，例如入口无法打开、检索结果异常或移动端排版错乱。</p>' +
+      '<p>提交后编辑组会在下一次内容修订时核对相关描述。</p>');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
